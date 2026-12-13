@@ -15,4 +15,4 @@ jobs:
       github.event.workflow_run.event == 'pull_request' &&
       (github.event.workflow_run.head_repository.full_name != github.repository ||
        github.event.workflow_run.actor.login == 'dependabot[bot]')
-    uses: hansemannn/github-action-titanium-module-build/.github/workflows/report.yml@main
+    uses: hansemannn/github-action-titanium-module-build/.github/workflows/report.yml@v1.0.0

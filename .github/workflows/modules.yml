@@ -10,4 +10,4 @@ permissions:
 
 jobs:
   modules:
-    uses: hansemannn/github-action-titanium-module-build/.github/workflows/build.yml@main
+    uses: hansemannn/github-action-titanium-module-build/.github/workflows/build.yml@v1.0.0
