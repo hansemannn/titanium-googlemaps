@@ -1,0 +1,18 @@
+name: Link fork module builds
+on:
+  workflow_run:
+    workflows: [Titanium modules]
+    types: [completed]
+
+permissions:
+  contents: read
+  actions: read
+  pull-requests: write
+
+jobs:
+  links:
+    if: >-
+      github.event.workflow_run.event == 'pull_request' &&
+      (github.event.workflow_run.head_repository.full_name != github.repository ||
+       github.event.workflow_run.actor.login == 'dependabot[bot]')
+    uses: hansemannn/github-action-titanium-module-build/.github/workflows/report.yml@v1.0.0
