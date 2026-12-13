@@ -1,0 +1,13 @@
+name: Titanium modules
+on:
+  pull_request:
+    types: [opened, synchronize, reopened]
+
+permissions:
+  contents: read
+  actions: read
+  pull-requests: write
+
+jobs:
+  modules:
+    uses: hansemannn/github-action-titanium-module-build/.github/workflows/build.yml@main
