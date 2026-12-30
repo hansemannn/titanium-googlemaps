@@ -233,7 +233,7 @@ static NSString *const kGMUMyLocationKeyPath = @"myLocation";
                  }];
   }
 
-  return _centerAnnotationOnTap;
+  return !_centerAnnotationOnTap;
 }
 
 - (void)mapView:(GMSMapView *)mapView didTapInfoWindowOfMarker:(GMSMarker *)marker
